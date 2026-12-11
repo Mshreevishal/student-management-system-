@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎓 Student Management System
 
 A full-stack Student Management System built with:
@@ -126,3 +127,6 @@ This redirects to `http://localhost:8080/students`, where you can manage student
 - **"Unknown database 'student_db'"** — make sure `createDatabaseIfNotExist=true`
   is present in the datasource URL, or run `database.sql` manually first.
 - **Port 8080 already in use** — change `server.port` in `application.properties`.
+=======
+# student-management-system-
+>>>>>>> 159fe2b65018a51de08437f522a1cb69ab787b46
